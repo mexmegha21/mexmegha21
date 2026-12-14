@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Megha! 👋
 
-<!--
-**mexmegha21/mexmegha21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Aspiring Python & Data Science Enthusiast
 
-Here are some ideas to get you started:
+I'm passionate about exploring the world of **Python, Data Analytics, Artificial Intelligence, and Machine Learning**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, solving programming problems, and building projects that turn data into meaningful insights.
+
+### 🌱 Currently Learning
+- Python Programming
+- Data Analytics
+- Data Science
+- Artificial Intelligence & Machine Learning
+- Data Visualization
+
+### 🚀 My Projects
+- 📊 Student Performance Analyzer
+- 🎓 Student Grade Calculator
+
+### 💡 Interests
+- Data Analysis & Visualization
+- Artificial Intelligence
+- Machine Learning
+- Problem Solving
+
+### 📫 Connect With Me
+- GitHub: [@mexmegha21](https://github.com/mexmegha21)
