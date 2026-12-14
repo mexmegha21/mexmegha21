@@ -25,3 +25,27 @@ I enjoy learning new technologies, solving programming problems, and building pr
 
 ### 📫 Connect With Me
 - GitHub: [@mexmegha21](https://github.com/mexmegha21)
+
+### 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,mysql" />
+</p>
+
+### 📊 Data Analytics & Visualization
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib" />
+</p>
+
+### 🤖 AI & Machine Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+</p>
+
+### 💻 Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+</p>
